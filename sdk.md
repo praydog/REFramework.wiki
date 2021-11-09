@@ -54,6 +54,10 @@ Alternative calling method:
 Returns an `RECamera*`. Inherits from `REManagedObject` and can use all of its related methods.
 
 ### `sdk.hook(method_definition, pre_function, post_function)`
+Creates a hook for `method_definition`, intercepting all incoming calls the game makes to it.
+
+Using `pre_function` and `post_function`, the behavior of these functions can be modified.
+
 NOTE: Some native methods may not be able to be hooked with this, e.g. if they are just a  wrapper over the native function. Some additional work will need to be done from our end to make those work.
 
 pre_function and post_function looks like so:
