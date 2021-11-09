@@ -7,8 +7,12 @@ RE3: `name` would get converted to `offline.name`
 ## `sdk.get_thread_context()`
 ## `sdk.get_native_singleton(name)`
 Returns a `void*`. Can be used with `sdk.call_native_func`
+
+Possible singletons can be found in the Native Singletons view in the Object Explorer.
 ## `sdk.get_managed_singleton(name)`
 Returns an `REManagedObject`.
+
+Possible singletons can be found in the Singletons view in the Object Explorer.
 ## `sdk.find_type_definition(name)`
 ## `sdk.call_native_func(object, type_definition, method_name, args...)`
 ## `sdk.call_object_func(managed_object, method_name, args...)`
@@ -30,6 +34,11 @@ function post_function(retval)
     -- return something else if you don't want the original return value
     return retval
 end
+```
+
+Example hook:
+```
+
 ```
 ## `sdk.to_managed_object(value)`
 ## `sdk.to_double(value)`
