@@ -1,4 +1,6 @@
-REManagedObjects are returned from methods like:
+REManagedObjects are the basic building blocks of most types in the game (unless they're native types).
+
+They are returned from methods like:
 * `sdk.call_native_func`
 * `sdk.call_object_func`
 * `sdk.get_managed_singleton`
