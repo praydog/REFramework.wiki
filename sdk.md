@@ -20,8 +20,11 @@ Returns an `REManagedObject*`.
 Possible singletons can be found in the Singletons view in the Object Explorer.
 ### `sdk.find_type_definition(name)`
 Returns an `RETypeDefinition*`.
+
 ### `sdk.call_native_func(object, type_definition, method_name, args...)`
 Return value is dependent on what the method returns.
+
+Full function prototype can be passed as `method_name` if there are multiple functions with the same name but different parameters.
 
 Should only be used with native types, not `REManagedObject` (though, it can be if wanted).
 
@@ -38,6 +41,8 @@ end
 ```
 ### `sdk.call_object_func(managed_object, method_name, args...)`
 Return value is dependent on what the method returns.
+
+Full function prototype can be passed as `method_name` if there are multiple functions with the same name but different parameters.
 
 Alternative calling method:
 `managed_object:call(method_name, args...)`
