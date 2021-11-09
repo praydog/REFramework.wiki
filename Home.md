@@ -1,0 +1,1 @@
+This is the REFramework wiki. It will mostly serve as documentation for the upcoming scripting system.
