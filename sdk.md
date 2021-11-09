@@ -51,7 +51,7 @@ Alternative calling method:
 ### `sdk.set_native_field(object, type_definition, field_name, value)`
 
 ### `sdk.get_primary_camera()`
-Returns an `RECamera*`. Inherits from `REManagedObject` and can use all of its related methods.
+Returns a `REManagedObject*`. Returns the current camera being used by the engine.
 
 ### `sdk.hook(method_definition, pre_function, post_function)`
 Creates a hook for `method_definition`, intercepting all incoming calls the game makes to it.
