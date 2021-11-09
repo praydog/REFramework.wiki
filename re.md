@@ -44,7 +44,7 @@ re.on_pre_gui_draw_element(function(element, context)
     end
 
     return true
-))
+end)
 ```
 
 ## Valid names for re.on_application_entry
