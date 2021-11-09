@@ -16,6 +16,8 @@ Triggers `function` when the application/module entry associated with  `name` is
 This is very powerful, and can be used to run code at many important points in the engine's logic loop.
 ### `re.on_pre_update_transform(transform, function)`
 ### `re.on_update_transform(transform, function)`
+Function prototype: `function on_*_update_transform(transform)`
+
 Triggers `function` when the `RETransform` passed is being updated.
 
 ### `re.on_pre_gui_draw_element(function)`
