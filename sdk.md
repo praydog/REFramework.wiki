@@ -15,6 +15,10 @@ pre_function and post_function looks like so:
 ```
 function pre_function(args)
     -- args are modifiable
+    -- args[1] = thread_context
+    -- args[2] = "this"/object pointer
+    -- rest of args are the actual parameters
+    -- actual parameters start at args[2] in a static function
 end
 
 function post_function(retval)
