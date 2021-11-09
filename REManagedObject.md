@@ -1,4 +1,8 @@
-REManagedObjects are returned from methods like `sdk.get_managed_singleton`, or even a result from `REManagedObject:call`.
+REManagedObjects are returned from methods like:
+* `sdk.call_native_func`
+* `sdk.call_object_func`
+* `sdk.get_managed_singleton`, 
+* `REManagedObject:call`.
 
 Example usage:
 ```
