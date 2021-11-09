@@ -43,7 +43,7 @@ Alternative calling method:
 `managed_object:call(method_name, args...)`
 
 ### `sdk.get_native_field(object, type_definition, field_name)`
-### `sdk.set_native_field(managed_object, field_name, value)`
+### `sdk.set_native_field(object, type_definition, field_name, value)`
 
 ### `sdk.get_primary_camera()`
 Returns an `RECamera*`. Inherits from `REManagedObject` and can use all of its related methods.
