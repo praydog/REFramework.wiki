@@ -5,7 +5,7 @@ Contains some utility functions and callback creators.
 Creates a MessageBox with `text`. Note that this will pause game execution until the user presses OK.
 
 # Callback Creators
-All creators have a pre and post function.
+All creators have a pre and post function. Pre meaning the callback gets triggered before the original method is called, and post being after it's called.
 ## `re.on_pre_application_entry(name, function)`
 ## `re.on_application_entry(name, function)`
 Triggers `function` when the application/module entry associated with  `name` is being executed.
