@@ -1,6 +1,8 @@
 ## `sdk.game_namespace(name)`
 Converts `name` to `game_namespace.name`.
+
 For example in DMC5: `name` would get converted to `app.name`
+
 RE3: `name` would get converted to `offline.name`
 ## `sdk.get_thread_context()`
 ## `sdk.get_native_singleton(name)`
