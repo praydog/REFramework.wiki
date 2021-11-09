@@ -4,25 +4,25 @@ Leveraging the RE Engine's IL2CPP implementation, REFramework gives developers p
 
 At the time of writing this, it is not currently released to the general public. I'm just getting the documentation out of the way.
 
-# Loading a script
+## Loading a script
 
-## Manual Loading
+### Manual Loading
 Click on `ScriptRunner` from the main REFramework menu. From there, press `Run Script` and locate the corresponding `*.lua` file you wish to load.
 
-## Automatic Loading
+### Automatic Loading
 Create an `autorun` folder in your game directory. REFramework will automatically load whatever `*.lua` scripts are in here during initialization.
 
-# Handling Lua errors
+## Handling Lua errors
 
-## During script startup
+### During script startup
 When a Lua error occurs here, a MessageBox will pop up explaining what the error is.
 
-## During callback execution
+### During callback execution
 When a Lua error occurs here, the reason will written to a debug log. [DebugView](https://docs.microsoft.com/en-us/sysinternals/downloads/debugview) is required to view these.
 
 We don't pop a MessageBox here so the user doesn't lock their game.
 
-# Side notes
+## Side notes
 Everything is subject to change and maybe refactored over time.
 
 RE Engine's IL2CPP implementation is not the same as Unity's. While RE Engine and Unity have many similarities, they are not the same, and no existing tooling for Unity or IL2CPP will work on the RE Engine.
