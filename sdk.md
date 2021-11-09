@@ -15,8 +15,28 @@ Returns an `REManagedObject`.
 
 Possible singletons can be found in the Singletons view in the Object Explorer.
 ## `sdk.find_type_definition(name)`
+Returns an `RETypeDefinition*`.
 ## `sdk.call_native_func(object, type_definition, method_name, args...)`
+Return value is dependent on what the method returns.
+
+Should only be used with native types, not REManagedObjects.
+
+Example:
+```
+local scene_manager = sdk.get_native_singleton("via.SceneManager")
+local scene_manager_type = sdk.find_type_definition("via.SceneManager")
+local scene = sdk.call_native_func(scene_manager, scene_manager_type, "get_CurrentScene")
+
+if scene ~= nil then
+    -- We can use call like this because scene is a managed object, not a native one.
+    scene:call("set_TimeScale", 5.0)
+end
+```
 ## `sdk.call_object_func(managed_object, method_name, args...)`
+Return value is dependent on what the method returns.
+
+Alternative calling method:
+`managed_object:call(method_name, args...)`
 ## `sdk.get_native_field(object, type_definition, field_name)`
 ## `sdk.set_native_field(managed_object, field_name, value)`
 ## `sdk.get_primary_camera()`
