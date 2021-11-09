@@ -1,3 +1,6 @@
+Main starting point for most things.
+
+# Methods
 ## `sdk.game_namespace(name)`
 Converts `name` to `game_namespace.name`.
 
