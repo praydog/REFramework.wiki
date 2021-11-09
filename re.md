@@ -33,7 +33,8 @@ re.on_pre_gui_draw_element(function(element, context)
 
     log.info("drawing element: " .. name)
 
-    if name == "GUIReticle" then
+    -- Stops the crosshair from being drawn in most RE Engine games.
+    if name == "GUIReticle" or name == "GUI_Reticle" then
         return false
     end
 
