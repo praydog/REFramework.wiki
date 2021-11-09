@@ -24,6 +24,8 @@ Triggers `function` when the `RETransform` passed is being updated.
 ### `re.on_gui_draw_element(function)`
 Function prototype: `function on_*_draw_element(element, context)`
 
+Triggers `function` when a GUI element is being drawn.
+
 Requires that a `bool` is returned in `on_pre_gui_draw_element`. When `false` is returned, the GUI element is not drawn.
 
 `element` is an `REComponent*`.
