@@ -12,6 +12,16 @@ Click on `ScriptRunner` from the main REFramework menu. From there, press `Run S
 ## Automatic Loading
 Create an `autorun` folder in your game directory. REFramework will automatically load whatever `*.lua` scripts are in here during initialization.
 
+# Handling Lua errors
+
+## During script startup
+When a Lua error occurs here, a MessageBox will pop up explaining what the error is.
+
+## During callback execution
+When a Lua error occurs here, the reason will written to a debug log. [DebugView](https://docs.microsoft.com/en-us/sysinternals/downloads/debugview) is required to view these.
+
+We don't pop a MessageBox here so the user doesn't lock their game.
+
 # Side notes
 Everything is subject to change and maybe refactored over time.
 
