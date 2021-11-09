@@ -1,25 +1,25 @@
 Main starting point for most things.
 
-# Methods
-## `sdk.game_namespace(name)`
+## Methods
+### `sdk.game_namespace(name)`
 Converts `name` to `game_namespace.name`.
 
 For example in DMC5: `name` would get converted to `app.name`
 
 RE3: `name` would get converted to `offline.name`
 
-## `sdk.get_thread_context()`
-## `sdk.get_native_singleton(name)`
+### `sdk.get_thread_context()`
+### `sdk.get_native_singleton(name)`
 Returns a `void*`. Can be used with `sdk.call_native_func`
 
 Possible singletons can be found in the Native Singletons view in the Object Explorer.
-## `sdk.get_managed_singleton(name)`
+### `sdk.get_managed_singleton(name)`
 Returns an `REManagedObject*`.
 
 Possible singletons can be found in the Singletons view in the Object Explorer.
-## `sdk.find_type_definition(name)`
+### `sdk.find_type_definition(name)`
 Returns an `RETypeDefinition*`.
-## `sdk.call_native_func(object, type_definition, method_name, args...)`
+### `sdk.call_native_func(object, type_definition, method_name, args...)`
 Return value is dependent on what the method returns.
 
 Should only be used with native types, not REManagedObjects (though, it can be if wanted).
@@ -41,13 +41,13 @@ Return value is dependent on what the method returns.
 Alternative calling method:
 `managed_object:call(method_name, args...)`
 
-## `sdk.get_native_field(object, type_definition, field_name)`
-## `sdk.set_native_field(managed_object, field_name, value)`
+### `sdk.get_native_field(object, type_definition, field_name)`
+### `sdk.set_native_field(managed_object, field_name, value)`
 
-## `sdk.get_primary_camera()`
+### `sdk.get_primary_camera()`
 Returns an `RECamera*`. Inherits from `REManagedObject` and can use all of its related methods.
 
-## `sdk.hook(method_definition, pre_function, post_function)`
+### `sdk.hook(method_definition, pre_function, post_function)`
 NOTE: Some native methods may not be able to be hooked with this, e.g. if they are just a  wrapper over the native function. Some additional work will need to be done from our end to make those work.
 
 pre_function and post_function looks like so:
@@ -79,9 +79,9 @@ end
 
 sdk.hook(sdk.find_type_definition("via.Scene"):get_method("get_TimeScale"), on_pre_get_timescale, on_post_get_timescale)
 ```
-## `sdk.to_managed_object(value)`
-## `sdk.to_double(value)`
-## `sdk.to_float(value)`
-## `sdk.to_int64(value)`
-## `sdk.to_ptr(value)`
-## `sdk.float_to_ptr(number)`
+### `sdk.to_managed_object(value)`
+### `sdk.to_double(value)`
+### `sdk.to_float(value)`
+### `sdk.to_int64(value)`
+### `sdk.to_ptr(value)`
+### `sdk.float_to_ptr(number)`
