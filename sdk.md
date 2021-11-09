@@ -11,7 +11,7 @@ Returns a `void*`. Can be used with `sdk.call_native_func`
 
 Possible singletons can be found in the Native Singletons view in the Object Explorer.
 ## `sdk.get_managed_singleton(name)`
-Returns an `REManagedObject`.
+Returns an `REManagedObject*`.
 
 Possible singletons can be found in the Singletons view in the Object Explorer.
 ## `sdk.find_type_definition(name)`
@@ -19,7 +19,7 @@ Returns an `RETypeDefinition*`.
 ## `sdk.call_native_func(object, type_definition, method_name, args...)`
 Return value is dependent on what the method returns.
 
-Should only be used with native types, not REManagedObjects.
+Should only be used with native types, not REManagedObjects (though, it can be if wanted).
 
 Example:
 ```
@@ -37,9 +37,13 @@ Return value is dependent on what the method returns.
 
 Alternative calling method:
 `managed_object:call(method_name, args...)`
+
 ## `sdk.get_native_field(object, type_definition, field_name)`
 ## `sdk.set_native_field(managed_object, field_name, value)`
+
 ## `sdk.get_primary_camera()`
+Returns an `RECamera*`. Inherits from `REManagedObject` and can use all of its related methods.
+
 ## `sdk.hook(method_definition, pre_function, post_function)`
 pre_function and post_function looks like so:
 ```
