@@ -1,7 +1,9 @@
 ## `sdk.game_namespace`
 ## `sdk.get_thread_context()`
 ## `sdk.get_native_singleton(name)`
+Returns a `void*`. Can be used with `sdk.call_native_func`
 ## `sdk.get_managed_singleton(name)`
+Returns an `REManagedObject`.
 ## `sdk.find_type_definition(name)`
 ## `sdk.call_native_func(object, type_definition, method_name, args...)`
 ## `sdk.call_object_func(managed_object, method_name, args...)`
@@ -12,9 +14,17 @@
 pre_function and post_function looks like so:
 ```
 function pre_function(args)
+    -- args are modifiable
 end
 
 function post_function(retval)
+    -- return something else if you don't want the original return value
     return retval
 end
 ```
+## `sdk.to_managed_object(value)`
+## `sdk.to_double(value)`
+## `sdk.to_float(value)`
+## `sdk.to_int64(value)`
+## `sdk.to_ptr(value)`
+## `sdk.float_to_ptr(number)`
