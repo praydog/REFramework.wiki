@@ -25,6 +25,10 @@ end
 ### `self:call(method_name, args...)`
 Return value is dependent on the method's return type. Wrapper over `sdk.call_object_func`.
 
+Full function prototype can be passed as `method_name` if there are multiple functions with the same name but different parameters.
+
+e.g. `self:call("foo(System.String, System.Single, System.UInt32, System.Object)", a, b, c, d)`
+
 Valid method names can be found in the Object Explorer. Find the type you're looking for, and valid methods will be found under `TDB Methods`.
 ### `self:get_type_definition()`
 Returns an `RETypeDefinition*`.
