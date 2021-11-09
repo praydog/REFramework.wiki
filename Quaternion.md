@@ -1,8 +1,15 @@
 ## Fields
-* `x: number`
-* `y: number`
-* `z: number`
-* `w: number`
+### `x: number`
+The X component of the `Quaternion`.
+
+### `y: number`
+The Y component of the `Quaternion`.
+
+### `z: number`
+The Z component of the `Quaternion`.
+
+### `w: number`
+The W component of the `Quaternion`.
 
 ## Methods
 
