@@ -24,6 +24,8 @@ end
 ## Methods
 ### `self:call(method_name, args...)`
 Return value is dependent on the method's return type. Wrapper over `sdk.call_object_func`.
+
+Valid method names can be found in the Object Explorer. Find the type you're looking for, and valid methods will be found under `TDB Methods`.
 ### `self:get_type_definition()`
 Returns an `RETypeDefinition*`.
 ### `self:get_field(name)`
