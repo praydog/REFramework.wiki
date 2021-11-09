@@ -1,7 +1,7 @@
 ## Methods
 
 ### `self:to_quat()` 
-Returns a `Quaternion` built from the `Matrix4x4f`.
+Returns a `Quaternion` built from `self`.
 
 ### `self:inverse()`
 Returns a `Matrix4x4f` that is the inverse of `self`.
