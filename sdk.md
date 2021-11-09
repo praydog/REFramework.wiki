@@ -23,7 +23,7 @@ Returns an `RETypeDefinition*`.
 ### `sdk.call_native_func(object, type_definition, method_name, args...)`
 Return value is dependent on what the method returns.
 
-Should only be used with native types, not REManagedObjects (though, it can be if wanted).
+Should only be used with native types, not `REManagedObject` (though, it can be if wanted).
 
 Example:
 ```
