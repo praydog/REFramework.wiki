@@ -1,4 +1,4 @@
-REManagedObjects are the basic building blocks of most types in the game (unless they're native types).
+REManagedObjects are the basic building blocks of most types in the engine (unless they're native types).
 
 They are returned from methods like:
 * `sdk.call_native_func`
