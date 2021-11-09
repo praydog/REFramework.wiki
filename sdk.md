@@ -38,7 +38,16 @@ end
 
 Example hook:
 ```
+function on_pre_set_timescale(args)
+end
 
+function on_post_set_timescale(retval)
+    -- Make the game run 5 times as fast instead
+    -- TODO: Make it so casting return values like this is not necessary
+    return sdk.float_to_ptr(5.0)
+end
+
+sdk.hook("via.Scene", on_pre_set_timescale, on_post_set_timescale)
 ```
 ## `sdk.to_managed_object(value)`
 ## `sdk.to_double(value)`
