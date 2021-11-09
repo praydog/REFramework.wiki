@@ -13,6 +13,8 @@ Click on `ScriptRunner` from the main REFramework menu. From there, press `Run S
 Create an `autorun` folder in your game directory. REFramework will automatically load whatever `*.lua` scripts are in here when it finishes initializing.
 
 # Side notes
+Everything is subject to change and maybe refactored over time.
+
 RE Engine's IL2CPP implementation is not the same as Unity's. While RE Engine and Unity have many similarities, they are not the same, and no existing tooling for Unity or IL2CPP will work on the RE Engine.
 
 C# scripting maybe a possibility in the future for more natural interaction with the engine, but is not currently being looked at. REFramework is open source, so any developer wishing to do that can try.
