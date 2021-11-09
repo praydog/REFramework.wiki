@@ -74,7 +74,7 @@ function on_post_get_timescale(retval)
     return sdk.float_to_ptr(5.0)
 end
 
-sdk.hook("via.Scene", "get_TimeScale", on_pre_get_timescale, on_post_get_timescale)
+sdk.hook(sdk.find_type_definition("via.Scene"):get_method("get_TimeScale"), on_pre_get_timescale, on_post_get_timescale)
 ```
 ## `sdk.to_managed_object(value)`
 ## `sdk.to_double(value)`
