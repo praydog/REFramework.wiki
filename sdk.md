@@ -36,7 +36,7 @@ if scene ~= nil then
     scene:call("set_TimeScale", 5.0)
 end
 ```
-## `sdk.call_object_func(managed_object, method_name, args...)`
+### `sdk.call_object_func(managed_object, method_name, args...)`
 Return value is dependent on what the method returns.
 
 Alternative calling method:
