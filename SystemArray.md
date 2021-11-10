@@ -8,7 +8,9 @@ Returns the array's elements as a lua table.
 
 Keep in mind these objects will all be full `REManagedObject` types, not the ValueTypes they represent, if any, like `System.Int32`
 ### `self:get_element(index)`
+Returns the object at `index` in the array.
 ### `self:get_size()`
+Returns the size of the array.
 
 ## Meta-methods
 ### `SystemArray[]`
