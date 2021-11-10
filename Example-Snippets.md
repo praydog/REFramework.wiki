@@ -1,3 +1,4 @@
+# RE Engine
 ## Grabbing components from a game object
 ```
 -- Find a component contained in a game object by its type name
@@ -20,5 +21,19 @@ local function get_components(game_object)
     end
 
     return game_object:call("get_Components"):get_elements()
+end
+```
+
+# Monster Hunter Rise
+## Getting the local player
+```
+local function get_localplayer()
+    local playman = sdk.get_managed_singleton("snow.player.PlayerManager")
+
+    if not playman then
+        return nil
+    end
+
+    return playman:call("getPlayer", 0)
 end
 ```
