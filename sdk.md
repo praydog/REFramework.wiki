@@ -24,7 +24,7 @@ Returns an `RETypeDefinition*`.
 ### `sdk.typeof(name)`
 Returns a `System.Type`. 
 
-Equivalent to calling `sdk.find_type_definition:get_runtime_type()`.
+Equivalent to calling `sdk.find_type_definition(name):get_runtime_type()`.
 
 Equivalent to `typeof` in C#.
 
