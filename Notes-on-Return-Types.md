@@ -7,6 +7,6 @@ This page refers to functions like:
 
 These functions have auto conversions for some types:
 * `System.String`
- * Gets converted to a normal lua string
+    * Gets converted to a normal lua string
 * `System.Int`, `System.UInt`, `System.Boolean`, `System.Single` types
- * Gets converted to native lua equivalents
+    * Gets converted to native lua equivalents
