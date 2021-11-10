@@ -37,3 +37,31 @@ local function get_localplayer()
     return playman:call("getPlayer", 0)
 end
 ```
+
+# Devil May Cry 5
+## Getting the local player
+```
+local function get_localplayer()
+    local playman = sdk.get_managed_singleton(sdk.game_namespace("PlayerManager"))
+
+    if not playman then
+        return nil
+    end
+
+    return playman:call("get_manualPlayer")
+end
+```
+
+# Resident Evil 2/3
+## Getting the local player
+```
+local function get_localplayer()
+    local playman = sdk.get_managed_singleton(sdk.game_namespace("PlayerManager"))
+
+    if not playman then
+        return nil
+    end
+
+    return playman:call("get_CurrentPlayer")
+end
+```
