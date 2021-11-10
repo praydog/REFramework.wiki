@@ -18,4 +18,6 @@ Inverts `self`. Returns nothing.
 `Matrix4x4f` `Vector4f` multiplication
 
 ### `Matrix4x4f[]`
-`Matrix4x4f` element indexing. Valid range is `[0, 16)`.
+`Matrix4x4f` element indexing. Valid range is `[0, 3)`.
+
+Returns a `Vector4f`.
