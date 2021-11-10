@@ -24,12 +24,11 @@ local function get_components(game_object)
 end
 ```
 
-## Dumping fields of an REManagedObject (very verbose)
+## Dumping fields of an REManagedObject or type (very verbose)
 ```
-local function dump_fields(object)
+-- type is the "typeof" variant, not the type definition
+local function dump_fields_by_type(type)
     log.info("Dumping fields...")
-
-    local object_type = object:call("GetType")
     local binding_flags = 32 | 16 | 4 | 8
 
     local fields = object_type:call("GetFields(System.Reflection.BindingFlags)", binding_flags)
@@ -41,6 +40,12 @@ local function dump_fields(object)
             log.info("Field: " .. field:call("ToString"))
         end
     end
+end
+
+local function dump_fields(object)
+    local object_type = object:call("GetType")
+
+    dump_fields_by_type(object_type)
 end
 ```
 
