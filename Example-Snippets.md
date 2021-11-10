@@ -65,3 +65,15 @@ local function get_localplayer()
     return playman:call("get_CurrentPlayer")
 end
 ```
+
+# Resident Evil 8
+## Getting the local player
+```
+local function get_localplayer()
+    if not propsman then
+        propsman = sdk.get_managed_singleton(sdk.game_namespace("PropsManager"))
+    end
+
+    return propsman:call("get_Player")
+end
+```
