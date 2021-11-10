@@ -29,8 +29,8 @@ end
 -- type is the "typeof" variant, not the type definition
 local function dump_fields_by_type(type)
     log.info("Dumping fields...")
-    local binding_flags = 32 | 16 | 4 | 8
 
+    local binding_flags = 32 | 16 | 4 | 8
     local fields = object_type:call("GetFields(System.Reflection.BindingFlags)", binding_flags)
 
     if fields then
