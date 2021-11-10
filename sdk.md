@@ -21,6 +21,13 @@ Possible singletons can be found in the Singletons view in the Object Explorer.
 ### `sdk.find_type_definition(name)`
 Returns an `RETypeDefinition*`.
 
+### `sdk.typeof(name)`
+Returns a `System.Type`. 
+
+Equivalent to calling `sdk.find_type_definition:get_runtime_type()`.
+
+Equivalent to `typeof` in C#.
+
 ### `sdk.call_native_func(object, type_definition, method_name, args...)`
 Return value is dependent on what the method returns.
 
