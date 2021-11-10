@@ -26,15 +26,13 @@ end
 
 ## Dumping fields of an REManagedObject (very verbose)
 ```
-local system_type = sdk.find_type_definition("System.RuntimeType")
-
 local function dump_fields(object)
     log.info("Dumping fields...")
 
     local object_type = object:call("GetType")
     local binding_flags = 32 | 16 | 4 | 8
 
-    local fields = sdk.call_native_func(object_type, system_type, "GetFields(System.Reflection.BindingFlags)", binding_flags)
+    local fields = object_type:call("GetFields(System.Reflection.BindingFlags)", binding_flags)
 
     if fields then
         fields = fields:get_elements()
