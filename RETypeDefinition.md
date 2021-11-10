@@ -8,3 +8,6 @@ Returns an `REMethodDefinition`. To be used in things like `sdk.hook`.
 
 ### `self:get_runtime_type()`
 Returns a `System.Type`. Useful for methods that require this. Equivalent to `typeof` in C#.
+
+### `self:create_instance()`
+Returns an `REManagedObject`.
