@@ -27,10 +27,10 @@ Draws text.
 ### `imgui.checkbox(label, value)`
 Returns a tuple of `changed`, `value`
 
-### `imgui.drag_float(label, value, speed, min, max, display_format (optional))
+### `imgui.drag_float(label, value, speed, min, max, display_format (optional))`
 Returns a tuple of `changed`, `value`
 
-### `imgui.drag_int(label, value, speed, min, max, display_format (optional))
+### `imgui.drag_int(label, value, speed, min, max, display_format (optional))`
 Returns a tuple of `changed`, `value`
 
 ### `imgui.input_text(label, value, flags (optional))`
