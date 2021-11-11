@@ -6,6 +6,11 @@ Returned from things like `REManagedObject:get_type_definition()` or `sdk.find_t
 ### `self:get_method(name)`
 Returns an `REMethodDefinition`. To be used in things like `sdk.hook`.
 
+### `self:get_methods()`
+Returns a list of `REMethodDefinition`
+
+Filters out methods that are potentially just stubs or null.
+
 ### `self:get_runtime_type()`
 Returns a `System.Type`. Useful for methods that require this. Equivalent to `typeof` in C#.
 
