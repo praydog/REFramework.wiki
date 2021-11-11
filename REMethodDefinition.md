@@ -18,4 +18,4 @@ Returns the number of parameters required to call the function.
 ### `self:is_static()`
 
 ### `self:call(obj, args...)`
-Equivalent to calling obj:call(args...)
+Equivalent to calling `obj:call(args...)`
