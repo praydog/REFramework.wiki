@@ -20,6 +20,22 @@ end)
 Draws a button with `label` text.
 
 Returns `true` when the user presses the button.
+
+### `imgui.text(text)`
+Draws text.
+
+### `imgui.checkbox(label, value)`
+Returns a tuple of `changed`, `value`
+
+### `imgui.drag_float(label, value, speed, min, max, display_format (optional))
+Returns a tuple of `changed`, `value`
+
+### `imgui.drag_int(label, value, speed, min, max, display_format (optional))
+Returns a tuple of `changed`, `value`
+
+### `imgui.input_text(label, value, flags (optional))`
+Returns a tuple of `changed`, `value`
+
 ### `imgui.combo(label, selection, values)`
 Returns a tuple of `changed, value`. 
 
