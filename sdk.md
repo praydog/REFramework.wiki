@@ -78,6 +78,7 @@ function pre_function(args)
     -- args[2] = "this"/object pointer
     -- rest of args are the actual parameters
     -- actual parameters start at args[2] in a static function
+    -- Some native functions will have the object start at args[1] and rest at args[2]
 end
 
 function post_function(retval)
