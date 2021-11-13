@@ -3,6 +3,17 @@ Type descriptor for objects in the RE Engine.
 Returned from things like `REManagedObject:get_type_definition()` or `sdk.find_type_definition(name)`
 
 ## Methods
+### `self:get_full_name()`
+Returns the full name of the class.
+
+Equivalent to concatenating `self:get_namespace()` and `self:get_name()`.
+
+### `self:get_name()`
+Returns the type name. Does not contain namespace.
+
+### `self:get_namespace()`
+Returns the namespace this type is contained in.
+
 ### `self:get_method(name)`
 Returns an `REMethodDefinition`. To be used in things like `sdk.hook`.
 
@@ -16,6 +27,9 @@ Returns the `RETypeDefinition` this type inherits from.
 
 ### `self:get_runtime_type()`
 Returns a `System.Type`. Useful for methods that require this. Equivalent to `typeof` in C#.
+
+### `self:is_value_type()`
+Returns whether the type is a [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype?view=net-5.0)
 
 ### `self:create_instance()`
 Returns an `REManagedObject`.
