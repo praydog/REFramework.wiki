@@ -29,7 +29,9 @@ Returns the `RETypeDefinition` this type inherits from.
 Returns a `System.Type`. Useful for methods that require this. Equivalent to `typeof` in C#.
 
 ### `self:is_value_type()`
-Returns whether the type is a [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype?view=net-5.0)
+Returns whether the type is a [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype?view=net-5.0).
+
+Does not necessarily need to inherit from `System.ValueType` for this to be true.
 
 ### `self:create_instance()`
 Returns an `REManagedObject`.
