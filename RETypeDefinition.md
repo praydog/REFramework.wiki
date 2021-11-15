@@ -22,6 +22,10 @@ Returns a list of `REMethodDefinition`
 
 Filters out methods that are potentially just stubs or null.
 
+
+### `self:get_fields()`
+Returns a list of `REField`
+
 ### `self:get_parent_type()`
 Returns the `RETypeDefinition` this type inherits from.
 
