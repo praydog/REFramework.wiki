@@ -22,6 +22,8 @@ Returns a list of `REMethodDefinition`
 
 Filters out methods that are potentially just stubs or null.
 
+### `self:get_field(name)`
+Returns an `REField`.
 
 ### `self:get_fields()`
 Returns a list of `REField`
