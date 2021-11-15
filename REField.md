@@ -8,7 +8,7 @@ Returns an `RETypeDefinition*`.
 ### `self:get_flags()`
 ### `self:is_static()`
 ### `self:is_literal()`
-### `self_get_data(obj)`
+### `self:get_data(obj)`
 Returns the data contained in the field for `obj`. 
 
 `obj` can be nil if the field is static.
