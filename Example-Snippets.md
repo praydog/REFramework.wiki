@@ -24,6 +24,33 @@ local function get_components(game_object)
 end
 ```
 
+## Generating enums/static fields
+```
+local function generate_enum(typename)
+    local t = sdk.find_type_definition(typename)
+    if not t then return {} end
+
+    local fields = t:get_fields()
+    local enum = {}
+
+    for i, field in ipairs(fields) do
+        if field:is_static() then
+            local name = field:get_name()
+            local raw_value = field:get_data(nil)
+
+            log.info(name .. " = " .. tostring(raw_value))
+
+            enum[name] = raw_value
+        end
+    end
+
+    return enum
+end
+
+via.hid.GamePadButton = generate_enum("via.hid.GamePadButton")
+app.HIDInputMode = generate_enum("app.HIDInputMode")
+```
+
 ## Dumping fields of an REManagedObject or type (very verbose)
 ```
 -- type is the "typeof" variant, not the type definition
