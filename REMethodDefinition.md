@@ -15,7 +15,14 @@ Returns an `RETypeDefinition*` corresponding to the class/type that declared thi
 ### `self:get_num_params()`
 Returns the number of parameters required to call the function.
 
+### `self:get_param_types()`
+Returns a list of `RETypeDefinition`
+
+### `self:get_param_names()`
+Returns a list of strings for the parameter names
+
 ### `self:is_static()`
+Returns whether this method is static or not.
 
 ### `self:call(obj, args...)`
 Equivalent to calling `obj:call(args...)`
