@@ -1,7 +1,7 @@
 Methods to be used on `re.on_frame` or `re.on_draw_ui`.
 
 ## Methods
-### `draw.world_text(text, pos, color)`
+### `draw.world_text(text, 3d_pos, color)`
 ### `draw.text(text, x, y, color)`
 ### `draw.filled_rect(x, y, w, h, color)`
 ### `draw.outline_rect(x, y, w, h, color)`
