@@ -8,3 +8,4 @@ Container for unknown ValueTypes.
 ### `self:dword()`
 ### `self:qword()`
 ### `self:address()`
+### `self.type`
