@@ -100,6 +100,11 @@ end
 
 sdk.hook(sdk.find_type_definition("via.Scene"):get_method("get_TimeScale"), on_pre_get_timescale, on_post_get_timescale)
 ```
+
+### `sdk.is_managed_object(value)`
+Returns true if `value` is a valid `REManagedObject`.
+
+Use only if necessary. Does a bunch of checks and calls [IsBadReadPtr](https://docs.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-isbadreadptr) a lot.
 ### `sdk.to_managed_object(value)`
 ### `sdk.to_double(value)`
 ### `sdk.to_float(value)`
