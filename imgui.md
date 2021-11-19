@@ -42,3 +42,13 @@ Returns a tuple of `changed, value`.
 `changed` = true when selection changes. 
 
 `value` is the selection index within `values` (a table)
+
+
+### `imgui.tree_node(label)`
+### `imgui.tree_node_ptr_id(id, label)`
+### `imgui.tree_node_str_id(id, label)`
+### `imgui.tree_pop()`
+All of the above `tree` functions must have a corresponding `tree_pop`!
+
+### `imgui.same_line()`
+### `imgui.is_item_hovered()`
