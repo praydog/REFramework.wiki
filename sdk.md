@@ -88,6 +88,8 @@ end
 
 function post_function(retval)
     -- return something else if you don't want the original return value
+    -- NOTE: the post_function will still be called if SKIP_ORIGINAL is returned from the pre_function
+    -- So, if your function expects something valid in return, keep that in mind, as retval will not be valid.
     return retval
 end
 ```
