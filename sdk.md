@@ -79,6 +79,11 @@ function pre_function(args)
     -- rest of args are the actual parameters
     -- actual parameters start at args[2] in a static function
     -- Some native functions will have the object start at args[1] and rest at args[2]
+
+    -- OPTIONAL: Specify an sdk.PreHookResult
+    -- e.g.
+    -- return sdk.PreHookResult.SKIP_ORIGINAL -- prevents the original function from being called
+    -- return sdk.PreHookResult.CALL_ORIGINAL -- calls the original function, same as not returning anything
 end
 
 function post_function(retval)
