@@ -111,3 +111,9 @@ Use only if necessary. Does a bunch of checks and calls [IsBadReadPtr](https://d
 ### `sdk.to_int64(value)`
 ### `sdk.to_ptr(value)`
 ### `sdk.float_to_ptr(number)`
+
+
+## Enums
+### `sdk.PreHookResult`
+* `sdk.PreHookResult.CALL_ORIGINAL`
+* `sdk.PreHookResult.SKIP_ORIGINAL`
