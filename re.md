@@ -6,6 +6,9 @@ Creates a MessageBox with `text`. Note that this will pause game execution until
 
 ## Callback Creators
 Most creators have a pre and post function. Pre meaning the callback gets triggered before the original method is called, and post being after it's called.
+### `re.on_script_reset(function)`
+Calls `function` when scripts are being reset. Useful for cleaning up stuff.
+
 ### `re.on_draw_ui(function)`
 Called every frame when the "Script Generated UI" in the menu is open. 
 
