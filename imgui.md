@@ -27,6 +27,8 @@ Creates a new window with the title of `name`.
 
 This function may only be called in `on_frame`, not `on_draw_ui`.
 
+Returns a bool. Returns `false` if the user wants to close the window.
+
 ### `imgui.end_window()`
 Ends the last `begin_window` call. Required.
 
