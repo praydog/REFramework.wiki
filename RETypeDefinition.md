@@ -40,13 +40,13 @@ Returns whether `self` or its parents are a `typename` or the `RETypeDefinition`
 ### `self:is_value_type()`
 Returns whether the type is a [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype?view=net-5.0).
 
+Does not necessarily need to inherit from `System.ValueType` for this to be true. An example would be `via.vec3`.
+
 ### `self:is_by_ref()`
 
 ### `self:is_pointer()`
 
 ### `self:is_primitive()`
-
-Does not necessarily need to inherit from `System.ValueType` for this to be true. An example would be `via.vec3`.
 
 ### `self:create_instance()`
 Returns an `REManagedObject`.
