@@ -40,6 +40,14 @@ Converts `self` to a `Vector3f`. Not available if `self` is already a `Vector3f`
 ### `self:to_vec4()`
 Converts `self` to a `Vector4f`. Not available if `self` is already a `Vector4f`.
 
+### `self:to_mat()`
+Converts `self` to a `Matrix4x4f`. Treats `self` as the forward vector.
+
+### `self:to_quat()`
+Converts `self` to a `Quaternion`. Treats `self` as the forward vector.
+
+Equivalent to `self:to_mat():to_quat()`.
+
 ## Meta-methods
 
 ### `VectorXf + VectorXf`
