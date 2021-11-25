@@ -32,3 +32,6 @@ Returns `true` if the user has issued any inputs to the controllers within the l
 ### `self:is_hmd_active()`
 Returns `true` if the user currently has their VR headset on.
 ### `self:is_action_active(action, source)`
+Returns `true` if the `action` belonging to `source` is active. 
+
+Active meaning that the user is e.g. holding the A button down if the A button was the `action`.
