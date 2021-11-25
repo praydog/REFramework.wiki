@@ -3,7 +3,7 @@ Container for unknown ValueTypes.
 ## Methods
 ### `self:call(name, args...)`
 ### `self:get_field(name)`
-### `self:set_field(name, value)
+### `self:set_field(name, value)`
 Note that this does not change anything in-game. `Bytes` is just a local copy.
 
 You'll need to pass the `Bytes` somewhere that would make use of the changed data.
