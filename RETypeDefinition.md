@@ -34,6 +34,9 @@ Returns the `RETypeDefinition` this type inherits from.
 ### `self:get_runtime_type()`
 Returns a `System.Type`. Useful for methods that require this. Equivalent to `typeof` in C#.
 
+### `self:is_a(typename or RETypeDefinition)`
+Returns whether `self` or its parents are a `typename` or the `RETypeDefinition` passed.
+
 ### `self:is_value_type()`
 Returns whether the type is a [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype?view=net-5.0).
 
