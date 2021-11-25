@@ -36,3 +36,18 @@ Returns an `RETypeDefinition*`.
 Return type is dependent on the field type.
 ### `self:set_field(name, value)`
 ### `self:get_address()`
+
+## Dangerous Methods
+Only use these if necessary!
+### `self:read_byte(offset)`
+### `self:read_short(offset)`
+### `self:read_dword(offset)`
+### `self:read_qword(offset)`
+### `self:read_float(offset)`
+### `self:read_double(offset)`
+### `self:write_byte(offset, value)`
+### `self:write_short(offset, value)`
+### `self:write_dword(offset, value)`
+### `self:write_qword(offset, value)`
+### `self:write_float(offset, value)`
+### `self:write_double(offset, value)`
