@@ -16,6 +16,20 @@ end)
 ```
 
 ## Methods
+### `imgui.begin_window(name, open, flags)`
+Creates a new window with the title of `name`.
+
+`open` is a bool. Can be `nil`. If not `nil`, a close button will be shown in the top right of the window.
+
+`flags` - ImGuiWindowFlags.
+
+`begin_window` must have a corresponding `end_window` call.
+
+This function may only be called in `on_frame`, not `on_draw_ui`.
+
+### `imgui.end_window()`
+Ends the last `begin_window` call. Required.
+
 ### `imgui.button(label)`
 Draws a button with `label` text.
 
