@@ -22,6 +22,9 @@ The W component of the `VectorXf`. Only `Vector4f` has this field.
 ### `self:dot(other)`
 Returns the dot product between `self` and `other`.
 
+### `self:cross(other)`
+Returns the cross product between `self` and `other`.
+
 ### `self:length()`
 Returns the length of `self`.
 
