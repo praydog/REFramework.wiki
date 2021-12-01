@@ -1,5 +1,7 @@
 Bindings for ImGui. Can be used in the `re.on_draw_ui` callback.
 
+Some methods can be used in `re.on_frame` if `begin_window`/`end_window` is used.
+
 Example:
 ```
 local thing = 1
