@@ -1,5 +1,5 @@
 ## Methods
-### `reframework:is_drawing_ui`
+### `reframework:is_drawing_ui()`
 Returns `true` if the REFramework menu is open.
 
 ### `reframework:get_game_name()`
