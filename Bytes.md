@@ -14,3 +14,5 @@ You'll need to pass the `Bytes` somewhere that would make use of the changed dat
 ### `self:address()`
 ### `self:get_type_definition()`
 ### `self.type`
+### `self.data`
+`std::vector<uint8_t>`
