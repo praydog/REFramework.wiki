@@ -37,3 +37,5 @@ C# scripting maybe a possibility in the future for more natural interaction with
 
 ## Thanks
 [cursey](https://github.com/cursey/) for helping build the scripting system.
+[The Hitchhiker](https://github.com/youwereeatenbyalid/) for testing/writing scripts/finding bugs/helpful suggestions.
+[alphaZomega](https://github.com/alphazolam) for testing/writing scripts/finding bugs/helpful suggestions.
