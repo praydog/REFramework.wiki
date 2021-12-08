@@ -1,6 +1,8 @@
 Container for unknown ValueTypes.
 
 ## Methods
+### `ValueType.new(typename)`
+
 ### `self:call(name, args...)`
 ### `self:get_field(name)`
 ### `self:set_field(name, value)`
