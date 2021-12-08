@@ -8,7 +8,9 @@ REFramework comes with a scripting system using Lua.
 
 Leveraging the RE Engine's IL2CPP implementation, REFramework gives developers powerful control over the game engine.
 
-At the time of writing this, it is not currently released to the general public. I'm just getting the documentation out of the way.
+Lua scripting can be found here now:
+Binaries: https://ci.appveyor.com/project/praydog/reframework-dev/build/artifacts
+Source code: https://github.com/praydog/REFramework/tree/sdk-improvements-re7-mhr
 
 ## Loading a script
 
