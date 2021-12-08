@@ -34,6 +34,12 @@ Returns the `RETypeDefinition` this type inherits from.
 ### `self:get_runtime_type()`
 Returns a `System.Type`. Useful for methods that require this. Equivalent to `typeof` in C#.
 
+### `self:get_size()`
+Returns the full size of the object. e.g. 0x14 for `System.Int32`.
+
+### `self:get_valuetype_size()`
+Returns the value type size. e.g. 4 for `System.Int32`. 
+
 ### `self:is_a(typename or RETypeDefinition)`
 Returns whether `self` or its parents are a `typename` or the `RETypeDefinition` passed.
 
