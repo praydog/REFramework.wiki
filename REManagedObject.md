@@ -38,6 +38,8 @@ Return type is dependent on the field type.
 ### `self:get_address()`
 
 ## Dangerous Methods
+Only use these if necessary!
+
 ### `self:add_ref()`
 Increments the object's internal reference count.
 ### `self:release()`
@@ -47,7 +49,6 @@ When a new Lua reference is created to an `REManagedObject`, REFramework automat
 
 The only time you will need to manually call `self:add_ref()` and `self:release()` is when a newly created object is returned by the engine, e.g. an array, or something from `sdk.create_instance()`.
 
-Only use these if necessary!
 ### `self:read_byte(offset)`
 ### `self:read_short(offset)`
 ### `self:read_dword(offset)`
