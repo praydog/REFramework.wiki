@@ -21,6 +21,10 @@ if scene ~= nil then
 end
 ```
 
+When a new Lua reference is created to an `REManagedObject`, REFramework automatically increments its reference count internally with `self:add_ref()`. This will keep the object alive until you are no longer referencing the object in Lua. `self:release()` is automatically called when Lua is no longer referencing the object anywhere.
+
+The only time you will need to manually call `self:add_ref()` and `self:release()` is when a newly created object is returned by the engine, e.g. an array, or something from `sdk.create_instance()`.
+
 ## Methods
 ### `self:call(method_name, args...)`
 Return value is dependent on the method's return type. Wrapper over `sdk.call_object_func`.
