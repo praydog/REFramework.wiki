@@ -31,6 +31,9 @@ Equivalent to `typeof` in C#.
 ### `sdk.create_instance(typename)`
 Returns an `REManagedObject`. Equivalent to calling `sdk.find_type_definition(typename):create_instance()`
 
+### `sdk.create_resource(typename, resource_path)`
+Returns an `REResource`.
+
 ### `sdk.call_native_func(object, type_definition, method_name, args...)`
 Return value is dependent on what the method returns.
 
