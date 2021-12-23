@@ -36,6 +36,7 @@ Returns an `RETypeDefinition*`.
 Return type is dependent on the field type.
 ### `self:set_field(name, value)`
 ### `self:get_address()`
+### `self:get_reference_count()`
 
 ## Dangerous Methods
 Only use these if necessary!
