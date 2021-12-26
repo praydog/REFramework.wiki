@@ -39,6 +39,14 @@ RE Engine's IL2CPP implementation is not the same as Unity's. While RE Engine an
 
 C# scripting maybe a possibility in the future for more natural interaction with the engine, but is not currently being looked at. REFramework is open source, so any developer wishing to do that can try.
 
+While REFramework's scripting API can do all sorts of things, [RE_RSZ](https://github.com/alphazolam/RE_RSZ) is another powerful tool and may be more suitable in some scenarios. 
+For example:
+* Inserting/cloning more game objects into a specific scene
+* Edits that don't require runtime awareness of the game's state
+* Time-sensitive edits to files (like something REFramework can't capture during startup)
+* Using it for base edits with an REFramework script on top for additional functionality
+* Changes that are impossible with REFramework's scripting system
+
 ## Thanks
 [cursey](https://github.com/cursey/) for helping build the scripting system.
 
