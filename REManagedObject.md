@@ -50,9 +50,9 @@ When a new Lua reference is created to an `REManagedObject`, REFramework automat
 
 The only time you will need to manually call `self:add_ref()` and `self:release()` is when a newly created object is returned by the engine, e.g. an array, or something from `sdk.create_instance()`.
 
-A more in-depth explanation can be found in this GDC presentation by Capcom:
+A more in-depth explanation can be found in the "FrameGC Algorithm" section of this GDC presentation by Capcom:
 
-https://github.com/kasicass/blog/blob/master/3d-reengine/2021_03_10_achieve_rapid_iteration_re_engine_design.md (scroll down to the "FrameGC Algorithm")
+https://github.com/kasicass/blog/blob/master/3d-reengine/2021_03_10_achieve_rapid_iteration_re_engine_design.md#framegc-algorithm-17
 
 ### `self:read_byte(offset)`
 ### `self:read_short(offset)`
