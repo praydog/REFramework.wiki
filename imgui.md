@@ -34,6 +34,15 @@ Returns a bool. Returns `false` if the user wants to close the window.
 ### `imgui.end_window()`
 Ends the last `begin_window` call. Required.
 
+### `imgui.begin_child_window(size, border, flags)`
+### `imgui.end_child_window()`
+### `imgui.begin_group()`
+### `imgui.end_group()`
+
+### `imgui.begin_rect()`
+### `imgui.end_rect(additional_size, rounding)`
+These two methods draw a rectangle around the elements between `begin_rect` and `end_rect`
+
 ### `imgui.button(label)`
 Draws a button with `label` text.
 
@@ -49,6 +58,12 @@ Returns a tuple of `changed`, `value`
 Returns a tuple of `changed`, `value`
 
 ### `imgui.drag_int(label, value, speed, min, max, display_format (optional))`
+Returns a tuple of `changed`, `value`
+
+### `imgui.slider_float(label, value, min, max, display_format (optional))`
+Returns a tuple of `changed`, `value`
+
+### `imgui.slider_int(label, value, min, max, display_format (optional))`
 Returns a tuple of `changed`, `value`
 
 ### `imgui.input_text(label, value, flags (optional))`
@@ -69,4 +84,6 @@ Returns a tuple of `changed, value`.
 All of the above `tree` functions must have a corresponding `tree_pop`!
 
 ### `imgui.same_line()`
+### `imgui.spacing()`
+### `imgui.new_line()`
 ### `imgui.is_item_hovered()`
