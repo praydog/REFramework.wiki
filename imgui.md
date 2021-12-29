@@ -36,7 +36,9 @@ Ends the last `begin_window` call. Required.
 
 ### `imgui.begin_child_window(size, border, flags)`
 `size` - Vector2f
+
 `border` - bool
+
 `flags` - ImGuiWindowFlags
 
 ### `imgui.end_child_window()`
