@@ -1,7 +1,5 @@
 This is the REFramework wiki. It will mostly serve as documentation for the upcoming scripting system.
 
-Mirrors can be found here: http://praydog.com/projects/
-
 ## Lua Scripting
 
 REFramework comes with a scripting system using Lua. 
