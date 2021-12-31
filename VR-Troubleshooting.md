@@ -36,4 +36,15 @@ Some other ones:
 You may want to start on all low or use the "Performance Priority" preset and work your way up to acceptable settings.
 
 ## What graphical settings are broken?
-Volumetric Lighting and Lens Flares. Will need the help of someone more experienced with shaders to fix these.
+Volumetric Lighting, Lens Flares, TAA, and Motion Blur. Will need the help of someone more experienced with shaders to fix these.
+
+## What graphical settings are forced?
+These are forced, but the forcing can be toggled off in REFramework's menu, under VR.
+
+* FPS, gets forced to "Variable" (uncapped)
+* Antialiasing, gets forced to "None" if using any TAA variant
+* Motion Blur, gets forced to "Off"
+* VSync, gets forced to "Off"
+* Lens Distortion, gets forced to "Off"
+
+These forced changes are not visual in the options menu, but will take effect.
