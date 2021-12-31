@@ -1,11 +1,11 @@
 Here you'll find various solutions and FAQ to various problems you may encounter with the VR mod.
 
 ## What is the status of RE7 and RE8?
-RE7 and RE8 are fully 6DOF, but with a few caveats:
+RE7 and RE8 are fully 6DOF and playable with a gamepad, but with a few caveats:
 * RE7 has no motion controls at the moment
 * RE8's motion controls are in an experimental and incomplete state
 * There is no full body IK yet like RE2/RE3
-* When playing with a gamepad, the audio positioning will not match up with your HMD rotation
+* The audio positioning will not match up with your HMD rotation
 * You cannot aim with your head yet
 
 You've been warned!
