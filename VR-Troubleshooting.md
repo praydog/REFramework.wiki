@@ -1,5 +1,8 @@
 Here you'll find various solutions and FAQ to various problems you may encounter with the VR mod.
 
+## Reporting a bug
+Report it on the [Issues](https://github.com/praydog/REFramework/issues) page.
+
 ## What is the status of RE7 and RE8?
 RE7 and RE8 are fully 6DOF and playable with a gamepad, but with a few caveats:
 * RE7 has no motion controls at the moment
