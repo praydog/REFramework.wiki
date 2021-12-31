@@ -29,11 +29,11 @@ Playing with a controller is supported.
 Bindings can be changed in SteamVR's controller bindings section.
 
 Known working default bindings:
-Oculus Touch
-Valve Index Knuckles
+* Oculus Touch
+* Valve Index Knuckles
 
 Needs additional testing:
-Vive Wands
+* Vive Wands
 
 If a set of controllers don't work as expected, they can be set up in the SteamVR controller bindings.
 
