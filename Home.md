@@ -1,5 +1,7 @@
 This is the REFramework wiki. It will mostly serve as documentation for the upcoming scripting system.
 
+[VR Troubleshooting](https://github.com/praydog/REFramework/wiki/VR-Troubleshooting)
+
 ## Lua Scripting
 
 REFramework comes with a scripting system using Lua. 
