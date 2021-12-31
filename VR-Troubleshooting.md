@@ -36,4 +36,4 @@ Some other ones:
 You may want to start on all low or use the "Performance Priority" preset and work your way up to acceptable settings.
 
 ## What graphical settings are broken?
-Volumetric Lighting and Lens Flares. Will need the help of someone more experience with shaders to fix these.
+Volumetric Lighting and Lens Flares. Will need the help of someone more experienced with shaders to fix these.
