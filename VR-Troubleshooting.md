@@ -1,0 +1,39 @@
+Here you'll find various solutions and FAQ to various problems you may encounter with the VR mod.
+
+## What is the status of RE7 and RE8?
+RE7 and RE8 are fully 6DOF, but with a few caveats:
+* RE7 has no motion controls at the moment
+* RE8's motion controls are in an experimental and incomplete state
+* There is no full body IK yet like RE2/RE3
+* When playing with a gamepad, the audio positioning will not match up with your HMD rotation
+* You cannot aim with your head yet
+
+You've been warned!
+
+## What about the others like DMC5 and MHRise?
+They are both fully 6DOF but with the least support, they have the same issue of audio positioning being incorrect.
+
+DMC5 has some issues with some incorrect UI elements.
+
+## Performance
+One of the most taxing parts of these mods is the **resolution** you have set.
+
+To modify your resolution in your headset:
+* Open the SteamVR overlay
+* Click on the cogwheel on the bottom right
+* Change "Render Resolution" to "Custom" and then lower the resolution until it is playable
+
+There are other demanding in-game quality settings (ranked by approximate performance impact):
+* Image Quality (set this to 100% if you're not sure, lower it if it improves performance)
+* Shadow Quality
+* Screen Space Reflections
+* Ambient Occlusion
+* Subsurface Scattering
+
+Some other ones:
+* Mesh Quality
+
+You may want to start on all low or use the "Performance Priority" preset and work your way up to acceptable settings.
+
+## What graphical settings are broken?
+Volumetric Lighting and Lens Flares. Will need the help of someone more experience with shaders to fix these.
