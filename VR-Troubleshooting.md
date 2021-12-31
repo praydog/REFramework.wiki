@@ -49,6 +49,8 @@ To modify the resolution in your headset:
 * Click on "Video"
 * Change "Render Resolution" to "Custom" and then lower the resolution until it is playable
 
+You can also use [openvr_fsr](https://github.com/fholger/openvr_fsr) with this mod.
+
 There are other demanding in-game quality settings (ranked by approximate performance impact):
 * Image Quality (set this to 100% if you're not sure, lower it if it improves performance)
 * Shadow Quality
