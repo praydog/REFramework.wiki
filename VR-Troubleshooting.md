@@ -23,6 +23,19 @@ RE2 and RE3 are:
 * Mostly right-handed
 
 Playing with a gamepad is supported. IK gets disabled when using one.
+Playing with a controller is supported.
+
+## Bindings
+Bindings can be changed in SteamVR's controller bindings section.
+
+Known working default bindings:
+Oculus Touch
+Valve Index Knuckles
+
+Needs additional testing:
+Vive Wands
+
+If a set of controllers don't work as expected, they can be set up in the SteamVR controller bindings.
 
 ## Performance
 One of the most taxing parts of these mods is the **resolution** you have set. The in-game resolution has no effect, it must be changed in SteamVR.
