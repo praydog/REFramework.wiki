@@ -72,5 +72,7 @@ These are forced, but the forcing can be toggled off in REFramework's menu, unde
 * Motion Blur, gets forced to "Off"
 * VSync, gets forced to "Off"
 * Lens Distortion, gets forced to "Off"
+* Lens Flares, gets forced to "Off"
+* Volumetric Lighting, gets forced to "Off"
 
 These forced changes are not visual in the options menu, but will take effect.
