@@ -19,14 +19,14 @@ They are both fully 6DOF but with the least support, they have the same issue of
 DMC5 has some issues with some incorrect UI elements.
 
 ## Gameplay
-RE2 and RE3 are:
+RE2 and RE3:
+* Motion controller support
 * Head-based movement
 * Smooth locomotion
 * Smooth turning
 * Mostly right-handed
 
 Playing with a gamepad is supported. IK gets disabled when using one.
-Playing with a controller is supported.
 
 ## Bindings
 Bindings can be changed in SteamVR's controller bindings section.
