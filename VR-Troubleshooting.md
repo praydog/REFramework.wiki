@@ -46,6 +46,7 @@ One of the most taxing parts of these mods is the **resolution** you have set. T
 To modify the resolution in your headset:
 * Open the SteamVR overlay
 * Click on the cogwheel on the bottom right
+* Click on "Video"
 * Change "Render Resolution" to "Custom" and then lower the resolution until it is playable
 
 There are other demanding in-game quality settings (ranked by approximate performance impact):
