@@ -11,6 +11,7 @@ If you are crashing, or are having a technical problem then upload the `re2_fram
 * Disabling SteamVR theater
 * Swapping between DX11 and DX12
 * Taking the headset off and putting it back on
+* If you are using an HDR monitor, unplugging the monitor temporarily has been a reported fix
 
 ## What is the status of RE7 and RE8?
 RE7 and RE8 are fully 6DOF and playable with a gamepad, but with a few caveats:
