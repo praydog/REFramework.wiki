@@ -8,7 +8,7 @@ If you are crashing, or are having a technical problem then upload the `re2_fram
 ## Opening the in-game menu with motion controllers
 Aim at the palm of your left hand with your head and your right hand. Do not press anything, and an overlay menu should show up.
 
-If that doesn't work, you can use the desktop version of the menu using the Insert key.
+If that doesn't work, you can use the desktop version of the menu using the Insert key. This method won't work in the headset.
 
 If that still doesn't work, options can be changed in the `re2_fw_config.txt` in your game directory.
 
