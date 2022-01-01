@@ -10,6 +10,8 @@ Aim at the palm of your left hand with your head and your right hand. Do not pre
 
 If that doesn't work, you can use the desktop version of the menu using the Insert key.
 
+If that still doesn't work, options can be changed in the `re2_fw_config.txt` in your game directory.
+
 ## Common fixes
 * Restarting SteamVR
 * Disabling overlay software
