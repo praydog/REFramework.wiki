@@ -3,6 +3,8 @@ Here you'll find various solutions and FAQ to various problems you may encounter
 ## Reporting a bug
 Report it on the [Issues](https://github.com/praydog/REFramework/issues) page.
 
+If you are crashing, or are having a technical problem then upload the `re2_framework_log.txt` in your game folder to the issue as well.
+
 ## Common fixes
 * Restarting SteamVR
 * Disabling overlay software
