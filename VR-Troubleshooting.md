@@ -21,6 +21,9 @@ If that still doesn't work, options can be changed in the `re2_fw_config.txt` in
 * If you are using an HDR monitor, unplugging the monitor temporarily has been a reported fix
 * If your screen looks squished with black bars turn off Borderless window mode
 
+### In RE2
+There is a known issue of a softlock sometimes occurring in the Birkin fight if it goes on too long. It can be fixed simply by disabling FirstPerson until he spawns again.
+
 ## What is the status of RE7 and RE8?
 RE7 and RE8 are fully 6DOF and playable with a gamepad, but with a few caveats:
 * RE7 has no motion controls at the moment
