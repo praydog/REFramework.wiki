@@ -5,6 +5,11 @@ Report it on the [Issues](https://github.com/praydog/REFramework/issues) page.
 
 If you are crashing, or are having a technical problem then upload the `re2_framework_log.txt` in your game folder to the issue as well.
 
+## Opening the in-game menu with motion controllers
+Aim at your left hand with your head and your right hand. Do not press anything, and an overlay menu should show up.
+
+If that doesn't work, you can use the desktop version of the menu using the Insert key.
+
 ## Common fixes
 * Restarting SteamVR
 * Disabling overlay software
