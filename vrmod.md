@@ -14,6 +14,8 @@ Returns a `Vector2f`.
 ### `vrmod:get_current_eye_transform()`
 ### `vrmod:get_current_projection_matrix()`
 ### `vrmod:get_standing_origin()`
+### `vrmod:set_standing_origin(pos)`
+`pos` is a Vector4f.
 ### `vrmod:get_action_set()`
 ### `vrmod:get_active_action_set()`
 ### `vrmod:get_action_trigger()`
