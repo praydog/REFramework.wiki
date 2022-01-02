@@ -94,6 +94,8 @@ You may want to start on all low or use the "Performance Priority" preset and wo
 
 The Lua scripts can have a minor impact on performance. If you don't mind playing without physical knifing and physical grenade throwing, you can remove their respective scripts from the `autorun` folder in your game directory.
 
+Enabling AFR/AER can be done under the "VR" section of the menu.
+
 ## What graphical settings are broken?
 Volumetric Lighting, Lens Flares, TAA, and Motion Blur. Will need the help of someone more experienced with shaders to fix these.
 
