@@ -30,6 +30,14 @@ When a Lua error occurs here, the reason will be written to a debug log. [DebugV
 
 We don't pop a MessageBox here so the user doesn't lock their game.
 
+## Finding game functions to call, and fields to grab
+Use the `ObjectExplorer` that's in the [developer builds](https://ci.appveyor.com/project/praydog/reframework-dev/build/artifacts). It can be found under `DeveloperTools` in the REFramework menu.
+
+Poke around the singletons until you find something you're interested in.
+
+Anything under `TDB Method` or `TDB Fields` of something within the `ObjectExplorer` can be called or grabbed using the various call and field getter/setter methods found here in the wiki.
+
+
 ## Side notes
 Everything is subject to change and maybe refactored over time.
 
