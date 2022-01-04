@@ -33,7 +33,13 @@ We don't pop a MessageBox here so the user doesn't lock their game.
 ## Finding game functions to call, and fields to grab
 Use the `ObjectExplorer` that's in the [developer builds](https://ci.appveyor.com/project/praydog/reframework-dev/build/artifacts). It can be found under `DeveloperTools` in the REFramework menu.
 
-Poke around the singletons until you find something you're interested in.
+Poke around the singletons until you find something you're interested in. 
+
+Objects under `Singletons` can be obtained with `sdk.get_managed_singleton("name")`, and `Native Singletons` with `sdk.get_native_singleton("name")`
+
+Do note that the `Singletons` (AKA Managed Singletons) are the usually the most exposed. They were originally written in C#.
+
+`Native Singletons` have fields and methods exposed, but they are usually hand picked. These ones were written in C++, and have the least amount of data exposed about them.
 
 Anything under `TDB Method` or `TDB Fields` of something within the `ObjectExplorer` can be called or grabbed using the various call and field getter/setter methods found here in the wiki.
 
