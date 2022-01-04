@@ -35,7 +35,9 @@ Use the `ObjectExplorer` that's in the [developer builds](https://ci.appveyor.co
 
 Poke around the singletons until you find something you're interested in. 
 
-Objects under `Singletons` can be obtained with `sdk.get_managed_singleton("name")`, and `Native Singletons` with `sdk.get_native_singleton("name")`
+Objects under `Singletons` can be obtained with `sdk.get_managed_singleton("name")`
+
+Objects under `Native Singletons` can be obtained with `sdk.get_native_singleton("name")`
 
 Do note that the `Singletons` (AKA Managed Singletons) are the usually the most exposed. They were originally written in C#.
 
