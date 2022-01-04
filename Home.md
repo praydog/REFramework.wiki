@@ -41,7 +41,7 @@ Do note that the `Singletons` (AKA Managed Singletons) are the usually the most 
 
 `Native Singletons` have fields and methods exposed, but they are usually hand picked. These ones were written in C++, and have the least amount of data exposed about them.
 
-Anything under `TDB Method` or `TDB Fields` of something within the `ObjectExplorer` can be called or grabbed using the various call and field getter/setter methods found here in the wiki.
+Anything under `TDB Methods` or `TDB Fields` of something within the `ObjectExplorer` can be called or grabbed using the various call and field getter/setter methods found here in the wiki.
 
 Good API to start on: [sdk](https://github.com/praydog/REFramework/wiki/sdk)
 
