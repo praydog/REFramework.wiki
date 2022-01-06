@@ -26,6 +26,7 @@ If that still doesn't work, options can be changed in the `re2_fw_config.txt` in
 * Restarting SteamVR
 * Disabling overlay software
 * Disabling SteamVR theater
+* Disabling "Hardware-accelerated GPU scheduling"
 * Swapping between DX11 and DX12
 * Taking the headset off and putting it back on
 * If you are using an HDR monitor, unplugging the monitor temporarily has been a reported fix
