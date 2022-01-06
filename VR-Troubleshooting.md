@@ -9,7 +9,11 @@ Newer builds (dinput8.dll only) with devmode enabled [here](https://ci.appveyor.
 ## Reporting a bug
 Report it on the [Issues](https://github.com/praydog/REFramework/issues) page.
 
-If you are crashing, or are having a technical problem then upload the `re2_framework_log.txt` in your game folder to the issue as well.
+If you are crashing, or are having a technical problem then upload these files from your game folder:
+* `re2_framework_log.txt`
+* `reframework_crash.dmp` if you are crashing
+
+If you do not have an `reframework_crash.dmp` and are crashing, download a newer build, links at the top of the page.
 
 ## Opening the in-game menu with motion controllers
 Aim at the palm of your left hand with your head and your right hand. Do not press anything, and an overlay menu should show up.
