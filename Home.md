@@ -45,7 +45,7 @@ Do note that the `Singletons` (AKA Managed Singletons) are the usually the most 
 
 Anything under `TDB Methods` or `TDB Fields` of something within the `ObjectExplorer` can be called or grabbed using the various call and field getter/setter methods found here in the wiki.
 
-Good API to start on: [sdk](https://github.com/praydog/REFramework/wiki/sdk)
+Good APIs to start on: [sdk](https://github.com/praydog/REFramework/wiki/sdk) and [re](https://github.com/praydog/REFramework/wiki/re)
 
 [Example Scripts](https://github.com/praydog/REFramework/wiki/Example-Scripts)
 
