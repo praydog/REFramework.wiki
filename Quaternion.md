@@ -1,3 +1,6 @@
+## Constructor
+`Quaternion.new(w, x, y, z)`
+
 ## Fields
 ### `x: number`
 The X component of the `Quaternion`.
