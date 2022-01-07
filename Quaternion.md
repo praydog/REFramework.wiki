@@ -1,5 +1,5 @@
 ## Constructor
-`Quaternion.new(w, x, y, z)`
+### `Quaternion.new(w, x, y, z)`
 
 ## Fields
 ### `x: number`
