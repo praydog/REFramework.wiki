@@ -42,13 +42,15 @@ RE7 and RE8 are fully 6DOF and playable with a gamepad, but with a few caveats:
 * RE7 has no motion controls at the moment
 * RE8's motion controls are in an experimental and incomplete state
 * There is no full body IK yet like RE2/RE3
-* The audio positioning will not match up with your HMD rotation
+* ~~The audio positioning will not match up with your HMD rotation~~ **fixed in a recent update**
 * You cannot aim with your head yet
 
 You've been warned!
 
 ## What about the others like DMC5 and MHRise?
-They are both fully 6DOF but with the least support, they have the same issue of audio positioning being incorrect.
+They are both fully 6DOF but with the least support.
+
+~~They have the same issue of audio positioning being incorrect~~ **only in MHRise now**.
 
 DMC5 has some issues with some incorrect UI elements.
 
