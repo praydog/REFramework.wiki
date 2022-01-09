@@ -37,3 +37,5 @@ Returns `true` if the user currently has their VR headset on.
 Returns `true` if the `action` belonging to `source` is active. 
 
 Active meaning that the user is e.g. holding the A button down if the A button was the `action`.
+### `vrmod:is_using_hmd_oriented_audio()`
+### `vrmod:toggle_hmd_oriented_audio()`
