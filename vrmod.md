@@ -16,6 +16,9 @@ Returns a `Vector2f`.
 ### `vrmod:get_standing_origin()`
 ### `vrmod:set_standing_origin(pos)`
 `pos` is a Vector4f.
+### `vrmod:get_rotation_offset()`
+### `vrmod:set_rotation_offset(quat)`
+### `vrmod:recenter_view()`
 ### `vrmod:get_action_set()`
 ### `vrmod:get_active_action_set()`
 ### `vrmod:get_action_trigger()`
