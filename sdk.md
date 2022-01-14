@@ -28,8 +28,10 @@ Equivalent to calling `sdk.find_type_definition(name):get_runtime_type()`.
 
 Equivalent to `typeof` in C#.
 
-### `sdk.create_instance(typename)`
+### `sdk.create_instance(typename, simplify)`
 Returns an `REManagedObject`. Equivalent to calling `sdk.find_type_definition(typename):create_instance()`
+
+`simplify` - defaults to `false`. Set this to `true` if this function is returning `nil`.
 
 ### `sdk.create_resource(typename, resource_path)`
 Returns an `REResource`.
