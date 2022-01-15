@@ -52,6 +52,8 @@ Good APIs to start on: [sdk](https://github.com/praydog/REFramework/wiki/sdk) an
 ## Side notes
 Everything is subject to change and maybe refactored over time.
 
+If there's something you find you can't do without native code, Lua can `require` native DLLs.
+
 RE Engine's IL2CPP implementation is not the same as Unity's. While RE Engine and Unity have many similarities, they are not the same, and no existing tooling for Unity or IL2CPP will work on the RE Engine.
 
 C# scripting maybe a possibility in the future for more natural interaction with the engine, but is not currently being looked at. REFramework is open source, so any developer wishing to do that can try.
