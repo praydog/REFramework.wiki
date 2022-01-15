@@ -15,7 +15,7 @@ Called every frame when the "Script Generated UI" in the menu is open.
 `imgui` functions can be called here, and will be placed in their own dropdown in the REFramework menu.
 
 ### `re.on_frame(function)`
-Called every frame. `draw` functions can be used here. Don't use `imgui` functions here.
+Called every frame. `draw` functions can be used here. Don't use `imgui` functions unless using `begin_window` etc...
 
 Try to minimize calling game methods when inside `on_frame` and `on_draw_ui`.
 
