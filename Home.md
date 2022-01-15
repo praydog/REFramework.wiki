@@ -70,3 +70,6 @@ For example:
 [The Hitchhiker](https://github.com/youwereeatenbyalid/) for testing/writing scripts/finding bugs/helpful suggestions.
 
 [alphaZomega](https://github.com/alphazolam) for testing/writing scripts/finding bugs/helpful suggestions.
+
+## Discords
+[Modding Haven](https://discord.gg/9Vr2SJ3)
