@@ -68,8 +68,10 @@ Alternative calling method:
 ### `sdk.get_primary_camera()`
 Returns a `REManagedObject*`. Returns the current camera being used by the engine.
 
-### `sdk.hook(method_definition, pre_function, post_function)`
+### `sdk.hook(method_definition, pre_function, post_function, ignore_jmp)`
 Creates a hook for `method_definition`, intercepting all incoming calls the game makes to it.
+
+`ignore_jmp` - Skips trying to follow the first jmp in the function. Defaults to `false`.
 
 Using `pre_function` and `post_function`, the behavior of these functions can be modified.
 
