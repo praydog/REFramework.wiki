@@ -82,11 +82,11 @@ end
 local function get_localplayer()
     local playman = sdk.get_managed_singleton("snow.player.PlayerManager")
 
-    if not playman then
-        return nil
+    if not playman then 
+         return 
     end
 
-    return playman:call("getPlayer", 0)
+    return playman:call("findMasterPlayer")
 end
 ```
 
