@@ -6,9 +6,9 @@ Container for unknown ValueTypes.
 ### `self:call(name, args...)`
 ### `self:get_field(name)`
 ### `self:set_field(name, value)`
-Note that this does not change anything in-game. `Bytes` is just a local copy.
+Note that this does not change anything in-game. `ValueType` is just a local copy.
 
-You'll need to pass the `Bytes` somewhere that would make use of the changed data.
+You'll need to pass the `ValueType` somewhere that would make use of the changed data.
 
 ### `self.type`
 ### `self.data`
