@@ -86,6 +86,9 @@ function pre_function(args)
     -- rest of args are the actual parameters
     -- actual parameters start at args[2] in a static function
     -- Some native functions will have the object start at args[1] and rest at args[2]
+    -- All args are void* and not auto-converted to their respective types.
+    -- You will need to do things like sdk.to_managed_object(args[2])
+    -- or sdk.to_int64(args[3]) to get arguments to better interact with or read.
 
     -- OPTIONAL: Specify an sdk.PreHookResult
     -- e.g.
@@ -97,6 +100,7 @@ function post_function(retval)
     -- return something else if you don't want the original return value
     -- NOTE: the post_function will still be called if SKIP_ORIGINAL is returned from the pre_function
     -- So, if your function expects something valid in return, keep that in mind, as retval will not be valid.
+    -- Make sure to convert custom retvals to sdk.to_ptr(retval)
     return retval
 end
 ```
