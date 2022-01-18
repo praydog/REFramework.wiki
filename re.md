@@ -30,6 +30,8 @@ Function prototype: `function on_*_update_transform(transform)`
 
 Triggers `function` when the `RETransform` passed is being updated.
 
+Be careful with these. You are able to register multiple callbacks with the same transform and function, leading to frame drops if too many are made. There's no way to delete a callback yet.
+
 ### `re.on_pre_gui_draw_element(function)`
 ### `re.on_gui_draw_element(function)`
 Function prototype: `function on_*_draw_element(element, context)`
