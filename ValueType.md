@@ -10,6 +10,9 @@ Note that this does not change anything in-game. `ValueType` is just a local cop
 
 You'll need to pass the `ValueType` somewhere that would make use of the changed data.
 
+### `self:address()`
+### `self:get_type_definition()`
+
 ### `self.type`
 ### `self.data`
 `std::vector<uint8_t>`
