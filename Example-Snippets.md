@@ -27,7 +27,7 @@ end
 ## Getting the current elapsed time in seconds
 ```
 local app_type = sdk.find_type_definition("via.Application")
-local get_elapsed_second = app_type:get_method("get_ElapsedSecond")
+local get_elapsed_second = app_type:get_method("get_UpTimeSecond")
 
 local function get_time()
     return get_elapsed_second:call(nil)
