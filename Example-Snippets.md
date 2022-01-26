@@ -61,6 +61,38 @@ via.hid.GamePadButton = generate_enum("via.hid.GamePadButton")
 app.HIDInputMode = generate_enum("app.HIDInputMode")
 ```
 
+## GUI Debugger
+```
+local known_elements = {}
+
+re.on_pre_gui_draw_element(function(element, context)
+    known_elements[element:call("get_GameObject")] = true
+end)
+
+re.on_draw_ui(function()
+    local sorted_elements = {}
+
+    for k, v in pairs(known_elements) do
+        if not pcall(k.call, k, "get_Name") then
+            known_elements[k] = nil
+        else
+            table.insert(sorted_elements, k)
+        end
+    end
+
+    table.sort(sorted_elements, function(a, b)
+        return a:call("get_Name") < b:call("get_Name")
+    end)
+
+    for element, _ in pairs(known_elements) do
+        if imgui.tree_node(element:call("get_Name") .. " " .. string.format("%x", element:get_address())) then
+            object_explorer:handle_address(element)
+            imgui.tree_pop()
+        end
+    end
+end)
+```
+
 ## Dumping fields of an REManagedObject or type (very verbose)
 ```
 -- type is the "typeof" variant, not the type definition
