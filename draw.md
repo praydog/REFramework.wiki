@@ -1,5 +1,7 @@
 Methods to be used on `re.on_frame` or `re.on_draw_ui`.
 
+If you need more rendering functionality, check out the REFramework plugin [reframework-d2d](https://github.com/cursey/reframework-d2d)
+
 ## Methods
 ### `draw.world_to_screen(world_pos)`
 Returns an optional `Vector2f` corresponding to the 2D screen position. Returns `nil` if `world_pos` is not visible.
