@@ -93,3 +93,12 @@ All of the above `tree` functions must have a corresponding `tree_pop`!
 ### `imgui.spacing()`
 ### `imgui.new_line()`
 ### `imgui.is_item_hovered()`
+
+### `imgui.load_font(filepath, size, [ranges])`
+Loads a font file from the `reframework/fonts` subdirectory at the specified `size` with optional Unicode `ranges` (an array of start, end pairs ending with 0). Returns a handle for use with `imgui.push_font()`. If `filepath` is nil, it will load the default font at the specified size.
+
+### `imgui.push_font(font)`
+Sets the font to be used for the next set of ImGui widgets/draw commands until `imgui.pop_font` is called.
+
+### `imgui.pop_font()`
+Unsets the previously pushed font.
