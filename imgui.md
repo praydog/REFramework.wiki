@@ -78,6 +78,14 @@ Returns a tuple of `changed`, `value`
 ### `imgui.combo(label, selection, values)`
 Returns a tuple of `changed, value`. 
 
+### `imgui.color_picker3(label, color (Vector3f), flags)
+
+### `imgui.color_picker4(label, color (Vector4f), flags)
+
+### `imgui.color_edit3(label, color (Vector3f), flags)
+
+### `imgui.color_edit4(label, color (Vector4f), flags)
+
 `changed` = true when selection changes. 
 
 `value` is the selection index within `values` (a table)
