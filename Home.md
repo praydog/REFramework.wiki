@@ -56,6 +56,9 @@ REFramework has the ability to run native DLL plugins. This can also just be use
 
 The plugins can perform much of what Lua can, with much more freedom. They have access to much of the important SDK functionality of REFramework, as well as useful callbacks for rendering/input/game code.
 
+### Loading a plugin
+Drop the `.dll` file into the `reframework/plugins` directory.
+
 ### Using the plugin API
 Include the `include` directory from the root REFramework project directory in your plugin. Include `API.hpp` if you are using C++ and want a more C++ approach to using the SDK.
 
@@ -106,9 +109,6 @@ extern "C" __declspec(dllexport) bool reframework_plugin_initialize(const REFram
 ```
 
 Optionally, you can specify a DllMain if for example your plugin absolutely needs to load immediately, or do not want the additional functionality of REFramework's plugin API.
-
-### Loading a plugin
-Drop the `.dll` file into the `reframework/plugins` directory.
 
 ### Example plugins
 https://github.com/praydog/REFramework/tree/master/example_plugin
