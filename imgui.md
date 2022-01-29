@@ -128,3 +128,6 @@ Sets the font to be used for the next set of ImGui widgets/draw commands until `
 
 ### `imgui.pop_font()`
 Unsets the previously pushed font.
+
+### `imgui.get_default_font_size()`
+Returns size of the default font for REFramework's UI.
