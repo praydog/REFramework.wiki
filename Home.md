@@ -12,6 +12,8 @@ Lua scripting can be found here now:
 
 Binaries: https://ci.appveyor.com/project/praydog/reframework-dev/build/artifacts
 
+If you are interested in native plugins: https://github.com/praydog/REFramework/wiki#plugins
+
 ## Loading a script
 
 ### Manual Loading
