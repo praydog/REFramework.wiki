@@ -63,6 +63,15 @@ Returns a tuple of `changed`, `value`
 ### `imgui.drag_float(label, value, speed, min, max, display_format (optional))`
 Returns a tuple of `changed`, `value`
 
+### `imgui.drag_float2(label, value (Vector2f), speed, min, max, display_format (optional))`
+Returns a tuple of `changed`, `value`
+
+### `imgui.drag_float3(label, value (Vector3f), speed, min, max, display_format (optional))`
+Returns a tuple of `changed`, `value`
+
+### `imgui.drag_float4(label, value (Vector4f), speed, min, max, display_format (optional))`
+Returns a tuple of `changed`, `value`
+
 ### `imgui.drag_int(label, value, speed, min, max, display_format (optional))`
 Returns a tuple of `changed`, `value`
 
