@@ -1,4 +1,4 @@
-This is the REFramework wiki. It will mostly serve as documentation for the upcoming scripting system.
+This is the REFramework wiki. It will mostly serve as documentation for the scripting and plugin system.
 
 [VR Troubleshooting](https://github.com/praydog/REFramework/wiki/VR-Troubleshooting)
 
@@ -50,6 +50,68 @@ You **CANNOT** use the `Reflection Methods` or `Reflection Properties` yet witho
 Good APIs to start on: [sdk](https://github.com/praydog/REFramework/wiki/sdk) and [re](https://github.com/praydog/REFramework/wiki/re)
 
 [Example Scripts](https://github.com/praydog/REFramework/wiki/Example-Scripts)
+
+## Plugins
+REFramework has the ability to run native DLL plugins.
+
+They can perform much of what Lua can do, with much more freedom. They have access to much of the important SDK functionality of REFramework, as well as useful callbacks for rendering/input/game code.
+
+### Using the plugin API
+Include the `include` directory from the root REFramework project directory in your plugin. Include `API.hpp` if you are using C++ and want a more C++ approach to using the SDK.
+
+From there, you have the option to export these functions:
+
+```cpp
+// OPTIONAL
+// Enforces plugin versioning
+// If REF's major version does not match the plugin's required version, the plugin will not load
+// If REF's minor version is less than the plugin's required version, the plugin will not load
+// If REF's patch version does not match, the plugin will load but a warning will be displayed in the plugin menu
+extern "C" __declspec(dllexport) void reframework_plugin_required_version(REFrameworkPluginVersion* version) {
+    version->major = REFRAMEWORK_PLUGIN_VERSION_MAJOR;
+    version->minor = REFRAMEWORK_PLUGIN_VERSION_MINOR;
+    version->patch = REFRAMEWORK_PLUGIN_VERSION_PATCH;
+
+    // Optionally, specify a specific game name that this plugin is compatible with.
+    //version->game_name = "MHRISE";
+}
+```
+
+```cpp
+// OPTIONAL
+// Used for initializing the REFramework SDK and additional functions
+extern "C" __declspec(dllexport) bool reframework_plugin_initialize(const REFrameworkPluginInitializeParam* param) {
+    API::initialize(param);
+
+    // Example usage of param functions
+    const auto functions = param->functions;
+    functions->on_lua_state_created(on_lua_state_created);
+    functions->on_lua_state_destroyed(on_lua_state_destroyed);
+    functions->on_frame(on_frame);
+    functions->on_pre_application_entry("BeginRendering", on_pre_begin_rendering); // Look at via.ModuleEntry or the wiki for valid names here
+    functions->on_post_application_entry("EndRendering", on_post_end_rendering);
+    functions->on_device_reset(on_device_reset);
+    functions->on_message((REFOnMessageCb)on_message);
+    functions->log_error("%s %s", "Hello", "error");
+    functions->log_warn("%s %s", "Hello", "warning");
+    functions->log_info("%s %s", "Hello", "info");
+    API::get()->log_error("%s %s", "Hello", "error");
+    API::get()->log_warn("%s %s", "Hello", "warning");
+    API::get()->log_info("%s %s", "Hello", "info");
+
+    return true;
+}
+```
+
+Optionally, you can specify a DllMain if for example your plugin absolutely needs to load immediately, or do not want the additional functionality of REFramework's plugin API.
+
+### Loading a plugin
+Drop the `.dll` file into the `reframework/plugins` directory.
+
+### Example plugins
+https://github.com/praydog/REFramework/tree/master/example_plugin
+
+https://github.com/cursey/reframework-d2d
 
 ## Side notes
 Everything is subject to change and maybe refactored over time.
