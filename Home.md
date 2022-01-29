@@ -52,7 +52,7 @@ Good APIs to start on: [sdk](https://github.com/praydog/REFramework/wiki/sdk) an
 [Example Scripts](https://github.com/praydog/REFramework/wiki/Example-Scripts)
 
 ## Plugins
-REFramework has the ability to run native DLL plugins.
+REFramework has the ability to run native DLL plugins. This can also just be used as a loose DLL loader, with no awareness of REF.
 
 They can perform much of what Lua can do, with much more freedom. They have access to much of the important SDK functionality of REFramework, as well as useful callbacks for rendering/input/game code.
 
