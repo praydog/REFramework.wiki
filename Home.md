@@ -78,6 +78,8 @@ extern "C" __declspec(dllexport) void reframework_plugin_required_version(REFram
 ```
 
 ```cpp
+using namespace reframework; // For API class
+
 // OPTIONAL
 // Used for initializing the REFramework SDK and additional functions
 extern "C" __declspec(dllexport) bool reframework_plugin_initialize(const REFrameworkPluginInitializeParam* param) {
