@@ -128,8 +128,6 @@ const auto scene_manager_full_name = scene_manager_type->get_full_name();
 OutputDebugString((std::stringstream{} << scene_manager_full_name << " Size: " << scene_manager_full_name.size()).str().c_str());
 
 const auto get_main_view = scene_manager_type->find_method("get_MainView");
-const auto main_view_type = get_main_view->get_return_type();
-
 const auto main_view = get_main_view->call<API::ManagedObject*>(vm_context, scene_manager);
 
 if (main_view == nullptr) {
