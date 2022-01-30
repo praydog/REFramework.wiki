@@ -3,6 +3,13 @@ There are 3 `VectorXf` types:
 * `Vector3f`
 * `Vector4f`
 
+## Creation
+### `Vector2f.new(x, y)`
+
+### `Vector3f.new(x, y, z)`
+
+### `Vector4f.new(w, x, y, z)`
+
 ## Fields
 
 ### `x: number`
