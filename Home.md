@@ -117,6 +117,9 @@ https://github.com/praydog/REFramework/tree/master/example_plugin
 
 https://github.com/cursey/reframework-d2d
 
+### Plugin headers
+https://github.com/praydog/REFramework/tree/master/include/reframework
+
 ## Side notes
 Everything is subject to change and maybe refactored over time.
 
