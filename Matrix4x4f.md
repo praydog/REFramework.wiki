@@ -1,3 +1,6 @@
+## Creation
+### `Matrix4x4f.new()`
+
 ## Methods
 
 ### `self:to_quat()` 
