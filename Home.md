@@ -112,6 +112,39 @@ extern "C" __declspec(dllexport) bool reframework_plugin_initialize(const REFram
 
 Optionally, you can specify a DllMain if for example your plugin absolutely needs to load immediately, or do not want the additional functionality of REFramework's plugin API.
 
+### Example of using native SDK functionality
+```cpp
+// Grabbing the game window size with a C++ call and invoke
+auto& api = API::get();
+const auto tdb = api->tdb();
+
+auto vm_context = api->get_vm_context();
+
+const auto scene_manager = api->get_native_singleton("via.SceneManager");
+const auto scene_manager_type = tdb->find_type("via.SceneManager");
+
+auto scene_manager_full_name = scene_manager_type->get_full_name();
+
+OutputDebugString((std::stringstream{} << scene_manager_full_name << " Size: " << scene_manager_full_name.size()).str().c_str());
+
+const auto get_main_view = scene_manager_type->find_method("get_MainView");
+const auto main_view_type = get_main_view->get_return_type();
+
+const auto main_view = get_main_view->call<API::ManagedObject*>(vm_context, scene_manager);
+
+if (main_view == nullptr) {
+    return;
+}
+
+// Method 1: Call
+float size[3]{};
+main_view->call("get_Size", &size, vm_context, main_view);
+
+// Method 2: Invoke
+auto get_size_invoke_result = main_view->invoke("get_Size", {});
+float* size_invoke = (float*)&get_size_invoke_result;
+```
+
 ### Example plugins
 https://github.com/praydog/REFramework/tree/master/example_plugin
 
