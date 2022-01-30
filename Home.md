@@ -123,7 +123,7 @@ auto vm_context = api->get_vm_context();
 const auto scene_manager = api->get_native_singleton("via.SceneManager");
 const auto scene_manager_type = tdb->find_type("via.SceneManager");
 
-auto scene_manager_full_name = scene_manager_type->get_full_name();
+const auto scene_manager_full_name = scene_manager_type->get_full_name();
 
 OutputDebugString((std::stringstream{} << scene_manager_full_name << " Size: " << scene_manager_full_name.size()).str().c_str());
 
