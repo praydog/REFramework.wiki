@@ -91,6 +91,14 @@ Returns a tuple of `changed, value`.
 
 `value` is the selection index within `values` (a table)
 
+### `imgui.color_picker(label, color, flags)`
+
+Returns a tuple of `changed`, `value`. `color` is an integer color in the form ABGR which `imgui` and `draw` APIs expect.
+
+### `imgui.color_picker_argb(label, color, flags)`
+
+Returns a tuple of `changed`, `value`. `color` is an integer color in the form ARGB.
+
 ### `imgui.color_picker3(label, color (Vector3f), flags)`
 
 Returns a tuple of `changed`, `value`
@@ -98,6 +106,14 @@ Returns a tuple of `changed`, `value`
 ### `imgui.color_picker4(label, color (Vector4f), flags)`
 
 Returns a tuple of `changed`, `value`
+
+### `imgui.color_edit(label, color, flags)`
+
+Returns a tuple of `changed`, `value`. `color` is an integer color in the form ABGR which `imgui` and `draw` APIs expect.
+
+### `imgui.color_edit_argb(label, color, flags)`
+
+Returns a tuple of `changed`, `value`. `color` is an integer color in the form ARGB.
 
 ### `imgui.color_edit3(label, color (Vector3f), flags)`
 
