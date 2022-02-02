@@ -162,4 +162,5 @@ enum ImGuiCond_
 };
 ```
 
-### `imgui.set_next_window_size(size (Vector2f or table))`
+### `imgui.set_next_window_size(size (Vector2f or table), condition)`
+`condition` is the `ImGuiCond` enum.
