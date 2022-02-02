@@ -136,6 +136,8 @@ All of the above `tree` functions must have a corresponding `tree_pop`!
 ### `imgui.new_line()`
 ### `imgui.is_item_hovered()`
 
+### `imgui.collapsing_header(name)`
+
 ### `imgui.load_font(filepath, size, [ranges])`
 Loads a font file from the `reframework/fonts` subdirectory at the specified `size` with optional Unicode `ranges` (an array of start, end pairs ending with 0). Returns a handle for use with `imgui.push_font()`. If `filepath` is nil, it will load the default font at the specified size.
 
