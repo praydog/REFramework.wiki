@@ -25,6 +25,8 @@ end
 ```
 
 ## Getting the current elapsed time in seconds
+In newer builds, `os.clock` is available.
+
 ```
 local app_type = sdk.find_type_definition("via.Application")
 local get_elapsed_second = app_type:get_method("get_UpTimeSecond")
