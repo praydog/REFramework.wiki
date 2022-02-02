@@ -147,3 +147,19 @@ Unsets the previously pushed font.
 
 ### `imgui.get_default_font_size()`
 Returns size of the default font for REFramework's UI.
+
+### `imgui.set_next_window_pos(pos (Vector2f or table), condition, pivot (Vector2f or table))`
+`condition` is the `ImGuiCond` enum.
+
+```
+enum ImGuiCond_
+{
+    ImGuiCond_None          = 0,        // No condition (always set the variable), same as _Always
+    ImGuiCond_Always        = 1 << 0,   // No condition (always set the variable)
+    ImGuiCond_Once          = 1 << 1,   // Set the variable once per runtime session (only the first call will succeed)
+    ImGuiCond_FirstUseEver  = 1 << 2,   // Set the variable if the object/window has no persistently saved data (no entry in .ini file)
+    ImGuiCond_Appearing     = 1 << 3    // Set the variable if the object/window is appearing after being hidden/inactive (or the first time)
+};
+```
+
+### `imgui.set_next_window_size(size (Vector2f or table))`
