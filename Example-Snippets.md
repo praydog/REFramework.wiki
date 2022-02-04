@@ -96,6 +96,8 @@ end)
 ```
 
 ## Dumping fields of an REManagedObject or type (very verbose)
+Use `object:get_type_definition():get_fields()` for an easier way to do this. The below snippet should rarely be used.
+
 ```
 -- type is the "typeof" variant, not the type definition
 local function dump_fields_by_type(type)
