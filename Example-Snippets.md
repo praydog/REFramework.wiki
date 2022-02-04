@@ -102,7 +102,7 @@ local function dump_fields_by_type(type)
     log.info("Dumping fields...")
 
     local binding_flags = 32 | 16 | 4 | 8
-    local fields = object_type:call("GetFields(System.Reflection.BindingFlags)", binding_flags)
+    local fields = type:call("GetFields(System.Reflection.BindingFlags)", binding_flags)
 
     if fields then
         fields = fields:get_elements()
