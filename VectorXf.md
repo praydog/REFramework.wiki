@@ -8,7 +8,7 @@ There are 3 `VectorXf` types:
 
 ### `Vector3f.new(x, y, z)`
 
-### `Vector4f.new(w, x, y, z)`
+### `Vector4f.new(x, y, z, w)`
 
 ## Fields
 
