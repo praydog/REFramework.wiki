@@ -166,3 +166,8 @@ enum ImGuiCond_
 
 ### `imgui.set_next_window_size(size (Vector2f or table), condition)`
 `condition` is the `ImGuiCond` enum.
+
+### `imgui.push_id(id)
+`id` can be an `int`, `const char*`, or `void*`.
+
+### `imgui.pop_id()`
